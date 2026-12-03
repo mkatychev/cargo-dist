@@ -213,7 +213,7 @@ dependencies = [
 
 [[package]]
 name = "axoproject"
-version = "0.34.0"
+version = "0.35.0-a"
 dependencies = [
  "axoasset",
  "axoprocess",
@@ -396,7 +396,7 @@ dependencies = [
 
 [[package]]
 name = "cargo-dist"
-version = "0.34.0"
+version = "0.35.0-a"
 dependencies = [
  "axoasset",
  "axocli",
@@ -445,7 +445,7 @@ dependencies = [
 
 [[package]]
 name = "cargo-dist-schema"
-version = "0.34.0"
+version = "0.35.0-a"
 dependencies = [
  "camino",
  "insta",
